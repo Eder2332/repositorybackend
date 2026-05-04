@@ -1,0 +1,20 @@
+{
+  "name": "desplegando-js",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "<ederson.vilca@tecsup.edu.pe>",
+  "license": "ISC",
+  "type": "commonjs",
+  "private": false,
+  "devDependencies": {
+    "dotenv": "^17.4.2",
+    "nodemon": "^3.1.14"
+  }
+}
